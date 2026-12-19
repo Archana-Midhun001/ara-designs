@@ -13,14 +13,28 @@ html {
   overflow-x: hidden;
 }
 
+
 body {
   background-color: var(--bg-cream);
   color: var(--text-dark);
   font-family: 'Plus Jakarta Sans', 'Noto Sans Malayalam', sans-serif;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
+  padding-top: 68px; /* Prevents fixed navbar from covering the hero */
 }
-
+section[id] {
+  scroll-margin-top: 76px;
+}
+.ara-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1030;
+  background: rgba(250, 248, 243, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border-soft);
+}
 .serif-font {
   font-family: 'Playfair Display', 'Noto Sans Malayalam', serif;
 }

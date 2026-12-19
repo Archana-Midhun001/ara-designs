@@ -80,7 +80,7 @@ $projects = [
 <body>
 
   <!-- Responsive Navbar -->
-  <nav class="navbar navbar-expand-lg ara-nav sticky-top py-2">
+<nav class="navbar navbar-expand-lg ara-nav fixed-top py-2">
     <div class="container">
       <a class="navbar-brand d-flex align-items-center gap-2 me-auto me-lg-0" href="#home">
         <span class="ara-logo-mark">A</span>
